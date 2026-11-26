@@ -5,7 +5,10 @@ from zxcvbn import zxcvbn # type: ignore
 
 HAS_ZXCVBN = True
 
-
+# who even cares about performance, as long as it goes from A to B? 
+# besides i dont care about performance when using python
+# Also, its not like you need it to be 0.001 ms faster. you would rarely need it daily
+# but i assure you your password is going nowhere
 
 def raw_pool_size(password: str) -> int:
     pool = 0
